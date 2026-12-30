@@ -107,7 +107,7 @@ export function SideNav() {
             onClick={closeAfterNavigation}
           >
             <NavIcon name="resume" />
-            Resumé
+            Résumé
           </NavLink>
           <NavLink
             to="/projects"
@@ -116,14 +116,6 @@ export function SideNav() {
           >
             <NavIcon name="projects" />
             Projects
-          </NavLink>
-          <NavLink
-            to="/events"
-            tabIndex={isOpen ? 0 : -1}
-            onClick={closeAfterNavigation}
-          >
-            <NavIcon name="events" />
-            Events & leadership
           </NavLink>
           <NavLink
             to="/contact"
@@ -142,7 +134,7 @@ export function SideNav() {
           </div>
 
           <div className="sideNavMeta">
-            <p>Design · Engineering · Events</p>
+            <p>Design · Engineering</p>
             <p>Stockholm, Sweden</p>
           </div>
         </div>

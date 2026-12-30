@@ -18,19 +18,18 @@ describe("Hero", () => {
     const heading = screen.getByRole("heading", { level: 1 });
     expect(heading).toHaveTextContent("Hi, I’m Carlo.");
     expect(heading).toHaveTextContent(
-      "I build digital experiences and bring people together.",
+      "I design and build human-centred digital experiences.",
     );
 
     const resume = screen.getByRole("link", { name: "Résumé" });
     const projects = screen.getByRole("link", { name: "Projects" });
-    const events = screen.getByRole("link", { name: "Events & leadership" });
+    expect(screen.queryByRole("link", { name: "Events & leadership" })).not.toBeInTheDocument();
 
     expect(resume).toHaveAttribute("href", "/resume");
     expect(projects).toHaveAttribute("href", "/projects");
-    expect(events).toHaveAttribute("href", "/events");
 
     // Match the main navigation order for predictable wayfinding.
-    expect(screen.getAllByRole("link")).toEqual([resume, projects, events]);
+    expect(screen.getAllByRole("link")).toEqual([resume, projects]);
 
     expect(
       screen.getByRole("img", { name: "Portrait of Carlo Barone" }),
