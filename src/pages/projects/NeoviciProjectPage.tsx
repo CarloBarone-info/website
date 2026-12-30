@@ -2,6 +2,7 @@ import { CaseStudyOverview } from "../../components/CaseStudyOverview";
 import { CaseStudyNavigation } from "../../components/CaseStudyNavigation";
 import "../../styles/neoviciProjectPage.css";
 import { BackToProjects } from "../../components/BackToProjects";
+import { PizzaInteractionCaseStudy } from "../../components/PizzaConfigurator";
 
 const cosmozHeroImage =
   "https://cdn.prod.website-files.com/612c779ad9c35386e150549b/6193adb686c1e914d27da4d0_reposition.png";
@@ -96,6 +97,8 @@ export function NeoviciProjectPage() {
             </p>
           </div>
         </section>
+
+        <PizzaInteractionCaseStudy />
 
         <section className="neoviciSection">
           <p className="neoviciSectionLabel">02 · Product context</p>
