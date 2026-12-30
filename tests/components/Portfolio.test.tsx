@@ -81,7 +81,10 @@ describe("Independent portfolio navigation", () => {
       addEventListener: () => undefined,
       removeEventListener: () => undefined,
     }));
-    render(<MemoryRouter><SideNav /></MemoryRouter>);
+    const { container } = render(<MemoryRouter><SideNav /></MemoryRouter>);
+    const marks = [...container.querySelectorAll<HTMLImageElement>(".sideNavBrandMark")];
+    expect(marks).toHaveLength(2);
+    expect(marks.every(mark => mark.getAttribute("src")?.includes("carloFavicon.svg?v=2"))).toBe(true);
     fireEvent.click(screen.getByRole("button", { name: "Open navigation" }));
     const navigation = screen.getByRole("navigation", { name: "Primary navigation" });
     expect(within(navigation).getAllByRole("link").map(link => link.textContent?.trim())).toEqual(["Home", "Résumé", "Projects", "Contact"]);
