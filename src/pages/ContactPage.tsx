@@ -1,7 +1,7 @@
 import profilePortrait from "../assets/profile-portrait.jpg";
 import { PageHeader } from "../components/PageHeader";
 import { ContactList } from "../components/lists/ContactList";
-import { eventsPortfolioUrl } from "../data/externalPortfolios";
+import { creativePortfolioUrl, eventsPortfolioUrl } from "../data/externalPortfolios";
 
 export function ContactPage() {
   return (
@@ -22,6 +22,10 @@ export function ContactPage() {
       <p className="otherPortfolioLink">
         Looking for my event coordination work?{" "}
         <a href={eventsPortfolioUrl}>Visit my separate events portfolio.</a>
+      </p>
+      <p className="otherPortfolioLink">
+        Looking for my music work?{" "}
+        <a href={creativePortfolioUrl}>Visit my separate creative portfolio.</a>
       </p>
     </div>
   );

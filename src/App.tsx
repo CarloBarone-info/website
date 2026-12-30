@@ -3,13 +3,12 @@ import "./styles/portfolioCaseStudies.css";
 import { HashRouter, Routes, Route } from "react-router-dom";
 import { Home } from "./pages/Home";
 import { ExternalRedirect } from "./components/ExternalRedirect";
-import { eventsPortfolioUrl } from "./data/externalPortfolios";
+import { creativePortfolioUrl, eventsPortfolioUrl } from "./data/externalPortfolios";
 import { ProjectsPage } from "./pages/ProjectsPage";
 import { ContactPage } from "./pages/ContactPage";
 import { ResumePage } from "./pages/ResumePage";
 import { SonifyingHourglassPage } from "./pages/projects/SonifyingHourglassPage";
 import { FicSonPage } from "./pages/projects/FicSonPage";
-import { IndieFilmMusicContestPage } from "./pages/projects/IndieFilmMusicContestPage";
 import { NeoviciProjectPage } from "./pages/projects/NeoviciProjectPage";
 import { KthProjectPage } from "./pages/projects/KthProjectPage";
 import { SideNav } from "./components/SideNav";
@@ -40,8 +39,10 @@ function App() {
           />
           <Route
             path="/projects/indie-film-music-contest"
-            element={<IndieFilmMusicContestPage />}
+            element={<ExternalRedirect url={creativePortfolioUrl + "#film-scoring"} />}
           />
+          <Route path="/projects/music-portfolio" element={<ExternalRedirect url={creativePortfolioUrl + "#arrangements"} />} />
+          <Route path="/creative" element={<ExternalRedirect url={creativePortfolioUrl} />} />
           <Route path="/projects/neovici" element={<NeoviciProjectPage />} />
           <Route path="/projects/kth" element={<KthProjectPage />} />
         </Routes>

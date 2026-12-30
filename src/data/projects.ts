@@ -1,6 +1,5 @@
 import gitHubLogo from "../assets/projects/github-portfolio/github-logo.png";
 import hourglassFinalImage from "../assets/projects/sonifying-hourglass/final.png";
-import museScoreImage from "../assets/projects/musescore/musescore-image.png";
 
 const neoviciImage =
   "https://cdn.prod.website-files.com/612c779ad9c35386e150549b/6193adb686c1e914d27da4d0_reposition.png";
@@ -8,9 +7,7 @@ const neoviciImage =
 const ficsonImage =
   "https://static.wixstatic.com/media/4ad051_b8d06067c0b44ed0901e5c71332e7f1a~mv2.jpg/v1/crop/x_0%2Cy_38%2Cw_960%2Ch_1204/fill/w_369%2Ch_463%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/TekniskaFicSon.jpg";
 
-const indieFilmImage = "https://img.youtube.com/vi/MGvWJ39T7gQ/hqdefault.jpg";
-
-export type ProjectSection = "selected-work" | "engineering" | "creative-practice";
+export type ProjectSection = "selected-work" | "engineering";
 
 export type Project = {
   title: string;
@@ -85,39 +82,10 @@ export const projects: Project[] = [
     imageAlt: "Finished Sonifying Hourglass prototype",
     link: "https://carlobarone.wixsite.com/main-page/sonifying-hourglass",
   },
-  {
-    title: "Indie Film Music Contest 2026",
-    slug: "indie-film-music-contest",
-    date: "2026",
-    isProject: true,
-    isLocalProject: true,
-    section: "creative-practice",
-    description:
-      "Two original film-scoring entries for animation and live action.",
-    image: indieFilmImage,
-    imageAlt: "Frame from the Indie Film Music Contest animation entry",
-    link: "https://carlobarone.wixsite.com/main-page/indie-film-music-contest-2026",
-  },
-  {
-    title: "Music arrangements",
-    slug: "music-portfolio",
-    date: "2023–",
-    isProject: true,
-    section: "creative-practice",
-    description:
-      "MuseScore portfolio of original compositions and arrangements across several genres.",
-    image: museScoreImage,
-    imageAlt: "MuseScore sheet-music preview artwork",
-    link: "https://musescore.com/user/59610958",
-  },
 ];
 
 export const selectedWork = projects.filter(
   (project) => project.section === "selected-work",
-);
-
-export const creativePractice = projects.filter(
-  (project) => project.section === "creative-practice",
 );
 
 export const engineeringWork = projects.filter(

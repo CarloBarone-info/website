@@ -7,7 +7,7 @@ import { Home } from "../../src/pages/Home";
 import { ResumePage } from "../../src/pages/ResumePage";
 import { ContactPage } from "../../src/pages/ContactPage";
 import { SideNav } from "../../src/components/SideNav";
-import { eventsPortfolioUrl } from "../../src/data/externalPortfolios";
+import { creativePortfolioUrl, eventsPortfolioUrl } from "../../src/data/externalPortfolios";
 import { ProjectList } from "../../src/components/lists/ProjectList";
 import { CaseStudyNavigation } from "../../src/components/CaseStudyNavigation";
 import { FicSonPage } from "../../src/pages/projects/FicSonPage";
@@ -34,12 +34,15 @@ describe("Portfolio discovery", () => {
     expect(screen.getByRole("link", { name: "Research & teaching" })).toHaveAttribute("href", "/projects/kth");
     expect(screen.queryByRole("link", { name: /explore event work/i })).not.toBeInTheDocument();
   });
-  it("groups GitHub separately without removing creative work", () => {
+  it("groups GitHub separately and links to the independent creative portfolio", () => {
     render(<MemoryRouter><ProjectList /></MemoryRouter>);
     const design = screen.getByRole("region", { name: "Selected design work" });
     expect(within(design).queryByRole("heading", { name: "GitHub" })).not.toBeInTheDocument();
     expect(within(screen.getByRole("region", { name: "Engineering" })).getByRole("heading", { name: "GitHub" })).toBeInTheDocument();
-    expect(within(screen.getByRole("region", { name: "Creative practice" })).getByRole("heading", { name: "Music arrangements" })).toBeInTheDocument();
+    expect(screen.queryByRole("region", { name: "Creative practice" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("heading", { name: "Music arrangements" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("heading", { name: "Indie Film Music Contest 2026" })).not.toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Visit my separate creative portfolio." })).toHaveAttribute("href", creativePortfolioUrl);
   });
   it("has a summary for each selected case", () => {
     expect(selectedWork.map((project) => project.slug)).toEqual(Object.keys(caseStudyDetails));
@@ -70,9 +73,10 @@ describe("Independent portfolio navigation", () => {
     expect(screen.queryByRole("heading", { name: /events & leadership/i })).not.toBeInTheDocument();
   });
 
-  it("keeps the separate portfolio link on the contact page", () => {
+  it("keeps both separate portfolio links on the contact page", () => {
     render(<MemoryRouter><ContactPage /></MemoryRouter>);
     expect(screen.getByRole("link", { name: "Visit my separate events portfolio." })).toHaveAttribute("href", eventsPortfolioUrl);
+    expect(screen.getByRole("link", { name: "Visit my separate creative portfolio." })).toHaveAttribute("href", creativePortfolioUrl);
   });
 
   it("keeps the main menu focused on design and engineering", () => {
