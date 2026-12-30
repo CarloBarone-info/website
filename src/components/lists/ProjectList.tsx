@@ -1,6 +1,7 @@
-import { creativePractice, engineeringWork, selectedWork } from "../../data/projects";
+import { engineeringWork, selectedWork } from "../../data/projects";
 import { ProjectCollection } from "../ProjectCollection";
 import { PageHeader } from "../PageHeader";
+import { creativePortfolioUrl } from "../../data/externalPortfolios";
 
 export function ProjectList() {
   return (
@@ -8,7 +9,7 @@ export function ProjectList() {
       <PageHeader
         eyebrow="Portfolio"
         title="Projects & practice"
-        intro="Professional product development, research-led interaction design, engineering and creative work."
+        intro="Professional product development, research-led interaction design and engineering."
       />
       <ProjectCollection
         title="Selected design work"
@@ -21,12 +22,10 @@ export function ProjectList() {
         items={engineeringWork}
         variant="engineering"
       />
-      <ProjectCollection
-        title="Creative practice"
-        description="Composition, sound and experimental work that shape how I think about perception, storytelling and interaction."
-        items={creativePractice}
-        variant="creative"
-      />
+      <p className="otherPortfolioLink">
+        Looking for my music work?{" "}
+        <a href={creativePortfolioUrl}>Visit my separate creative portfolio.</a>
+      </p>
     </div>
   );
 }

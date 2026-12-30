@@ -6,7 +6,7 @@ I treat this portfolio as a product in its own right: a place to communicate how
 
 **Live portfolio:** https://carlobarone-info.github.io/website/
 
-Event and project coordination work has its own independent [portfolio repository](https://github.com/CarloBarone-info/events-portfolio). This site remains focused on design, frontend engineering, research and creative practice.
+Event and project coordination work has its own independent [portfolio repository](https://github.com/CarloBarone-info/events-portfolio). Music composition, film scoring and arrangements have moved to the independent [creative portfolio](https://github.com/CarloBarone-info/creative-portfolio). This site remains focused on design, frontend engineering and interaction research.
 
 ---
 
@@ -16,6 +16,7 @@ The circular illustrated portrait is the shared Carlo Barone brand mark, used in
 
 - **Design & engineering:** deep blue (`#1746A2`) on golden yellow (`#F4C430`), drawn from the existing accent and highlight tokens. The contrast is intended to convey clear, structured work alongside creative exploration.
 - **Events & coordination:** the same mark uses deep plum on apricot in the separate events portfolio.
+- **Creative practice:** the same mark uses deep forest green on mint in the separate creative portfolio.
 
 Use the SVG in `public/carloFavicon.svg` as the single source for the browser icon and navigation mark. The mark should remain legible at small sizes, and the light/dark interface retains its existing colours.
 
@@ -71,7 +72,7 @@ Instead of saying that I have worked with UX, product development, frontend engi
 
 Not every project needs equal prominence.
 
-The homepage will prioritize a small number of projects that best demonstrate my professional capabilities, while creative and experimental work will remain available as a separate part of my practice.
+The homepage will prioritize a small number of projects that best demonstrate my professional capabilities, while music composition and arrangements live in the separate creative portfolio. Sound-based interaction design research remains here.
 
 ### 4. Decisions and trade-offs matter
 
@@ -117,7 +118,7 @@ I am improving the portfolio incrementally, prioritizing the changes that have t
 
 ### Phase 3 — Portfolio information architecture
 
-- [ ] Separate **Selected Work** from **Creative Work**
+- [x] Separate **Selected Work** from **Creative Work** into independent portfolios
 - [ ] Prioritize projects that demonstrate professional design and engineering capabilities
 - [ ] Reduce the number of equally weighted project cards
 - [ ] Introduce a homepage section for selected case studies
