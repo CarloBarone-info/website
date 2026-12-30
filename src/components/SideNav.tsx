@@ -3,6 +3,8 @@ import { NavLink } from "react-router-dom";
 import { NavIcon } from "./NavIcon";
 import { ThemeToggle } from "./ThemeToggle";
 
+const brandMark = `${import.meta.env.BASE_URL}carloFavicon.svg?v=2`;
+
 export function SideNav() {
   const [isOpen, setIsOpen] = useState(false);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
@@ -55,11 +57,12 @@ export function SideNav() {
         tabIndex={isOpen ? -1 : 0}
         onClick={() => setIsOpen(true)}
       >
+        <img className="sideNavBrandMark" src={brandMark} alt="" width={24} height={24} />
+        <span>Menu</span>
         <span className="sideNavToggleIcon" aria-hidden="true">
           <span />
           <span />
         </span>
-        <span>Menu</span>
       </button>
 
       <div
@@ -74,9 +77,12 @@ export function SideNav() {
         aria-hidden={!isOpen}
       >
         <div className="sideNavHeader">
-          <div>
-            <p className="eyebrow">Navigation</p>
-            <p className="sideNavName">Carlo Barone</p>
+          <div className="sideNavHeaderBrand">
+            <img className="sideNavBrandMark" src={brandMark} alt="" width={40} height={40} />
+            <div>
+              <p className="eyebrow">Navigation</p>
+              <p className="sideNavName">Carlo Barone</p>
+            </div>
           </div>
 
           <button

@@ -10,6 +10,15 @@ Event and project coordination work has its own independent [portfolio repositor
 
 ---
 
+## Visual identity
+
+The circular illustrated portrait is the shared Carlo Barone brand mark, used in the favicon and in-site navigation. Its geometry stays the same across the independent portfolios, while the colours identify their areas of work.
+
+- **Design & engineering:** deep blue (`#1746A2`) on golden yellow (`#F4C430`), drawn from the existing accent and highlight tokens. The contrast is intended to convey clear, structured work alongside creative exploration.
+- **Events & coordination:** the same mark uses deep plum on apricot in the separate events portfolio.
+
+Use the SVG in `public/carloFavicon.svg` as the single source for the browser icon and navigation mark. The mark should remain legible at small sizes, and the light/dark interface retains its existing colours.
+
 ## Product goal
 
 The goal of this portfolio is not only to collect projects.

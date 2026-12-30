@@ -647,6 +647,13 @@
   outline-offset: 4px;
 }
 
+.sideNavBrandMark {
+  display: block;
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+}
+
 .sideNavToggleIcon {
   display: grid;
   gap: 4px;
@@ -717,10 +724,22 @@
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 24px;
+  gap: 12px;
   padding-bottom: 34px;
   border-bottom: 1px solid var(--border);
   text-align: left;
+}
+
+.sideNavHeaderBrand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.sideNavHeaderBrand .sideNavBrandMark {
+  width: 40px;
+  height: 40px;
 }
 
 .sideNavHeader .eyebrow {
