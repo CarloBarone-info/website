@@ -6,6 +6,8 @@ I treat this portfolio as a product in its own right: a place to communicate how
 
 **Live portfolio:** https://carlobarone-info.github.io/website/
 
+Event and project coordination work has its own independent [portfolio repository](https://github.com/CarloBarone-info/events-portfolio). This site remains focused on design, frontend engineering, research and creative practice.
+
 ---
 
 ## Product goal

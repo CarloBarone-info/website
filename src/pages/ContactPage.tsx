@@ -1,6 +1,7 @@
 import profilePortrait from "../assets/profile-portrait.jpg";
 import { PageHeader } from "../components/PageHeader";
 import { ContactList } from "../components/lists/ContactList";
+import { eventsPortfolioUrl } from "../data/externalPortfolios";
 
 export function ContactPage() {
   return (
@@ -8,7 +9,7 @@ export function ContactPage() {
       <PageHeader
         eyebrow="Contact"
         title="Let’s talk"
-        intro="Whether you are building a digital product, planning an event, or coordinating a team, I would be happy to talk."
+        intro="Whether you are designing or building a digital product, or want to discuss a frontend or UX opportunity, I would be happy to talk."
       />
 
       <figure className="contactPortrait">
@@ -18,6 +19,10 @@ export function ContactPage() {
 
 
       <ContactList />
+      <p className="otherPortfolioLink">
+        Looking for my event coordination work?{" "}
+        <a href={eventsPortfolioUrl}>Visit my separate events portfolio.</a>
+      </p>
     </div>
   );
 }

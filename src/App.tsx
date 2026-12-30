@@ -1,9 +1,9 @@
 import "./App.css";
-import "./styles/eventsPage.css";
 import "./styles/portfolioCaseStudies.css";
 import { HashRouter, Routes, Route } from "react-router-dom";
 import { Home } from "./pages/Home";
-import { EventsPage } from "./pages/EventsPage";
+import { ExternalRedirect } from "./components/ExternalRedirect";
+import { eventsPortfolioUrl } from "./data/externalPortfolios";
 import { ProjectsPage } from "./pages/ProjectsPage";
 import { ContactPage } from "./pages/ContactPage";
 import { ResumePage } from "./pages/ResumePage";
@@ -28,7 +28,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/resume" element={<ResumePage />} />
           <Route path="/projects" element={<ProjectsPage />} />
-          <Route path="/events" element={<EventsPage />} />
+          <Route path="/events" element={<ExternalRedirect url={eventsPortfolioUrl} />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route
             path="/projects/fictitious-soundscapes"

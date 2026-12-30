@@ -9,7 +9,7 @@ export function Hero() {
         <h1>
           Hi, I’m Carlo.
           <span className="heroHeadline">
-            I build digital experiences and bring people together.
+            I design and build human-centred digital experiences.
           </span>
         </h1>
 
@@ -17,7 +17,7 @@ export function Hero() {
           I’m a frontend developer and UX designer with a research background
           in human-centred interaction design. I turn complex information into
           understandable experiences, from financial software and accessible
-          museum interfaces to the teams behind live music events.
+          museum interfaces.
         </p>
 
         <div className="heroActions">
@@ -26,9 +26,6 @@ export function Hero() {
           </Link>
           <Link to="/projects" className="button">
             Projects
-          </Link>
-          <Link to="/events" className="button secondary">
-            Events &amp; leadership
           </Link>
         </div>
       </div>
